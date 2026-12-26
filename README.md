@@ -1,6 +1,6 @@
 <div align="center">
 
-   ![](https://komarev.com/ghpvc/?username=Caringiscreepy&color=DB4D86&base=1000&label=˶˃ᵕ˂˶♡ഒ)
+   ![](https://komarev.com/ghpvc/?username=Caringiscreepy&color=F09DB5&base=1000&label=˶˃ᵕ˂˶♡ഒ)
 
 <img src= "https://github.com/user-attachments/assets/06b4a7b1-5ee5-4230-8b6f-6e8f366b3008" width="100%"/>  
 
