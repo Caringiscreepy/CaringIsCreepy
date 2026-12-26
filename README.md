@@ -15,7 +15,7 @@
 <img width="150" height="150" alt="178_sin_titulo_20261225205910" src="https://github.com/user-attachments/assets/008af730-498c-419c-8a96-acae7224ac71" />
 
 
-⠀ ⠀𖹭⠀ ⠀ ⠀ [Ata](https://caringiscreepy.atabook.org/)  ⠀⠀‎𖹭⠀ ⠀ [Spacehey](https://spacehey.com/profile?id=4535052)‎ ⠀⠀ 𖹭 ⠀ ⠀ ⠀[Pronounspage](https://pronouns.cc/@caringiscreepy)⠀ ⠀ ‎𖹭⠀⠀⠀ [Twitter](https://x.com/caringiiscreepy) ⠀ ⠀𖹭 ⠀ ⠀[Listography](https://listography.com/9242521002)⠀ ⠀ 𖹭
+⠀𖹭⠀ [Ata](https://caringiscreepy.atabook.org/)  ⠀⠀‎𖹭⠀ ⠀ [Spacehey](https://spacehey.com/profile?id=4535052)‎ ⠀⠀ 𖹭 ⠀ ⠀ ⠀[Pronounspage](https://pronouns.cc/@caringiscreepy)⠀ ⠀ ‎𖹭⠀⠀⠀ [Twitter](https://x.com/caringiiscreepy) ⠀ ⠀𖹭 ⠀ ⠀[Listography](https://listography.com/9242521002)⠀ ⠀ 𖹭
 
 
 <div align="center">ㅤ
