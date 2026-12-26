@@ -13,7 +13,7 @@
 <img width="200" height="200" alt="178_sin_titulo_20261225205918" src="https://github.com/user-attachments/assets/8a9e6907-bffd-4689-b6d8-d340e2ef6beb" />
 
 
- [Ata](https://caringiscreepy.atabook.org/) [Spacehey](https://spacehey.com/profile?id=4535052) [Pronounspage](https://pronouns.cc/@caringiscreepy) [Twitter](https://x.com/caringiiscreepy)  <img width="44" height="60" alt="tumblr_89bd74056bec1061d554c9b7a2ecc867_e47b95b1_500" src="https://github.com/user-attachments/assets/292c56cb-44d8-4b7c-b6b2-41fefc14c406" />
+𖹭 [Ata](https://caringiscreepy.atabook.org/) ‎𖹭 [Spacehey](https://spacehey.com/profile?id=4535052)‎ 𖹭 [Pronounspage](https://pronouns.cc/@caringiscreepy) ‎𖹭 [Twitter](https://x.com/caringiiscreepy)
 
 
 <div align="center">ㅤ
