@@ -17,6 +17,6 @@
 
 ⠀𖹭⠀ [Ata](https://caringiscreepy.atabook.org/)  ⠀⠀‎𖹭⠀ ⠀ [Spacehey](https://spacehey.com/profile?id=4535052)‎ ⠀⠀ 𖹭 ⠀ ⠀ ⠀[Pronounspage](https://pronouns.cc/@caringiscreepy)⠀ ⠀ ‎𖹭⠀⠀⠀ [Twitter](https://x.com/caringiiscreepy) ⠀ ⠀𖹭 ⠀ ⠀[Listography](https://listography.com/9242521002)⠀ ⠀ 𖹭
 
-
-<div align="center">ㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+<img src= "<img width="1024" height="562" alt="177_sin_titulo_20261225205216" src="https://github.com/user-attachments/assets/1d386ad8-ead5-4048-9e7d-5e07cd45222d" />
+" width="100%"/> 
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
